@@ -1,6 +1,7 @@
 :root {
     font-family: "Inter", sans-serif;
 
+    --gray: #3131318a;
     --gray-very-light: #edf2f5;
     --gray-light: rgba(219, 222, 224, 0.767);
     --font-color: #7d8c94;
@@ -15,10 +16,13 @@ dialog {
     padding: 30px;
 
     width: 27vw;
+    height: fit-content;
     margin: auto;
 
     outline: none;
     border: none;
+
+    box-shadow: 5px 10px 10px var(--gray);
 }
 
 dialog::backdrop {
@@ -38,11 +42,13 @@ form {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    align-items: center;
 }
 
 form > div {
     display: flex;
     flex-direction: column;
+    width: 100%;
 }
 
 input {
@@ -57,4 +63,8 @@ input {
 
 input:focus {
     outline: 2px solid var(--gray-light);
+}
+
+img {
+    margin: auto;
 }
