@@ -8,8 +8,10 @@ fields.forEach(element => {
         if (event.target.validity.valid) {
             errorText.textContent = "";
             errorText.className = "error inactive";
+            event.target.classList.remove("nomatch")
         } else if (event.target.validity.valueMissing) {
             errorText.textContent =  "This is a required question, please enter a value"
+            event.target.classList.add("nomatch")
         }
     })
 });
@@ -24,6 +26,9 @@ email.addEventListener("input", event => {
     if (event.target.validity.typeMismatch) {
         errorText.textContent =  "A valid email address is required"
         errorText.className = "error active";
+        email.classList.add("nomatch")
+    } else {
+        email.classList.remove("nomatch")
     }
 })
 
@@ -38,8 +43,14 @@ confirmPassword.addEventListener("input", event => {
     if (form.elements["confirm-password"].value !== form.elements["password"].value) {
         errorText.textContent =  "Passwords do not match"
         errorText.className = "error active";
+
+        confirmPassword.classList.add("nomatch")
+        password.classList.add("nomatch")
     } else {
         errorText.className = "error inactive";
+
+        confirmPassword.classList.remove("nomatch")
+        password.classList.remove("nomatch")
     }
 })
 
@@ -50,7 +61,13 @@ password.addEventListener("input", event => {
     if (form.elements["confirm-password"].value !== form.elements["password"].value) {
         errorText.textContent =  "Passwords do not match"
         errorText.className = "error active";
+
+        confirmPassword.classList.add("nomatch")
+        password.classList.add("nomatch")
     } else {
         errorText.className = "error inactive";
+
+        confirmPassword.classList.remove("nomatch")
+        password.classList.remove("nomatch")
     }
 })

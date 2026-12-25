@@ -9,6 +9,7 @@
     --blue-dark: #374264;
 
     --red: #cc4141;
+    --red-light: #cc414144;
 
     --font-color: #7d8c94;
 }
@@ -83,6 +84,18 @@ input {
 
 input:focus {
     outline: 2px solid var(--gray-light);
+}
+
+.nomatch,
+input:user-invalid {
+    outline: 2px solid var(--red);
+    background-color: var(--red-light);
+    color: var(--red);
+}
+
+input:user-invalid:focus,
+.nomatch:focus {
+    outline: 2px solid var(--red);
 }
 
 img {
