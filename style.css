@@ -6,3 +6,16 @@
     content: "*";
     color: red;
 }
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.39); 
+  backdrop-filter: blur(2px);
+}
+
+body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
