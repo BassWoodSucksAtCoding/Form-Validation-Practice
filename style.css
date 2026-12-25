@@ -1,10 +1,24 @@
 :root {
     font-family: "Inter", sans-serif;
+
+    --gray-very-light: #edf2f5;
+    --gray-light: rgba(219, 222, 224, 0.767);
+    --font-color: #7d8c94;
 }
 
 .required::after {
     content: "*";
     color: red;
+}
+
+dialog {
+    padding: 30px;
+
+    width: 27vw;
+    margin: auto;
+
+    outline: none;
+    border: none;
 }
 
 dialog::backdrop {
@@ -18,4 +32,29 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form > div {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    background-color: var(--gray-very-light);
+    border: none;
+    border-radius: 3px;
+
+    color: var(--font-color);
+
+    height: 25px;
+}
+
+input:focus {
+    outline: 2px solid var(--gray-light);
 }
