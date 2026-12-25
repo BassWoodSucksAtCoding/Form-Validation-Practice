@@ -4,6 +4,10 @@
     --gray: #3131318a;
     --gray-very-light: #edf2f5;
     --gray-light: rgba(219, 222, 224, 0.767);
+    
+    --blue: #566696;
+    --blue-dark: #374264;
+
     --font-color: #7d8c94;
 }
 
@@ -67,4 +71,20 @@ input:focus {
 
 img {
     margin: auto;
+}
+
+button {
+    background-color: var(--blue);
+    width: 100%;
+    height: 3em;
+
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    color: white;
+}
+
+button:hover{
+    background-color: var(--blue-dark);
+    cursor: pointer;
 }
