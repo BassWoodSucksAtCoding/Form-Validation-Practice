@@ -1,0 +1,8 @@
+:root {
+    font-family: "Inter", sans-serif;
+}
+
+.required::after {
+    content: "*";
+    color: red;
+}
