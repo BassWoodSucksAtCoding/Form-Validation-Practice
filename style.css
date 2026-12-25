@@ -63,6 +63,8 @@ input {
     color: var(--font-color);
 
     height: 25px;
+
+    text-indent: 5px;
 }
 
 input:focus {
