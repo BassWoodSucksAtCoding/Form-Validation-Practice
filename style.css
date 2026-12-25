@@ -8,6 +8,8 @@
     --blue: #566696;
     --blue-dark: #374264;
 
+    --red: #cc4141;
+
     --font-color: #7d8c94;
 }
 
@@ -101,4 +103,17 @@ button {
 button:hover{
     background-color: var(--blue-dark);
     cursor: pointer;
+}
+
+.error {
+    color: var(--red);
+    font-size: 14px;
+}
+
+.active {
+    display: block;
+}
+
+.inactive {
+    display: none;
 }
