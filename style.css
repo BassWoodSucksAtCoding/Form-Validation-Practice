@@ -55,6 +55,18 @@ form > div {
     width: 100%;
 }
 
+p {
+    font-size: 12px;
+}
+
+a:link {
+    color: var(--blue);
+}
+
+a:visited {
+    color: var(--blue-dark);
+}
+
 input {
     background-color: var(--gray-very-light);
     border: none;
@@ -62,7 +74,7 @@ input {
 
     color: var(--font-color);
 
-    height: 25px;
+    height: 2em;
 
     text-indent: 5px;
 }
