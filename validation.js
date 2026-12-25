@@ -1,7 +1,10 @@
 const fields = document.querySelectorAll("form > div")
 fields.forEach(element => {
-
-    element.querySelector("input").addEventListener("input", event => {
+    const input = element.querySelector("input")
+    if (!input) {
+        return
+    }
+    input.addEventListener("input", event => {
         const errorText = event.target.parentElement.querySelector("span")
         errorText.className = "error active";
 
@@ -70,4 +73,23 @@ password.addEventListener("input", event => {
         confirmPassword.classList.remove("nomatch")
         password.classList.remove("nomatch")
     }
+})
+
+const submit = document.querySelector("button")
+submit.addEventListener("click", event => {
+    let allValid = true
+
+    fields.forEach(element => {
+        const span = element.querySelector("span")
+        if (!span.classList.contains("inactive")) {
+            allValid = false
+            return
+        }
+    })
+
+    if (allValid) {
+        const submitText = submit.parentElement.querySelector("span")
+        submitText.classList.remove("inactive")
+    }
+    
 })

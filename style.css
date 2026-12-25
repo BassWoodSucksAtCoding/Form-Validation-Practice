@@ -130,3 +130,10 @@ button:hover{
 .inactive {
     display: none;
 }
+
+.submit {
+    color: rgb(39, 99, 39);
+    font-size: 14px;
+    margin: auto;
+    margin-top: 5px;
+}
